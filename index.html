@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Recipe Finder</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Fontawesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind & Daisy -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="poppins-font bg-stone-100 text-teal-900">
+  <!-- Header -->
+  <div class="bg-stone-100 shadow-sm py-2">
+    <header class=" mx-auto w-full md:w-11/12 ">
+      <div class="navbar ">
+        <div class="w-full md:w-1/2 navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+              </svg>
+            </div>
+            <ul tabindex="0"
+              class="menu menu-md dropdown-content bg-teal-950 text-white rounded-box z-1 mt-6 w-60 px-4 py-10 shadow">
+              <li class="p-2"><a href="#">Home</a></li>
+              <li class="p-2"><a href="#">About</a></li>
+              <li class="p-2"><a href="#">Recipes</a></li>
+
+              <a class="btn bg-white text-teal-950">Browse recipes</a>
+            </ul>
+          </div>
+          <h3 class="text-xl text-teal-950 font-bold"><i class="fa-regular fa-snowflake"></i> Healthy Recipe Finder</h3>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="flex gap-10 font-semibold px-1 transition">
+            <li class="hover:border-b-2 hover:border-orange-200 transition"><a href="#">Home</a></li>
+            <li class="hover:border-b-2 hover:border-orange-200 transition"><a href="#">About</a></li>
+            <li class="hover:border-b-2 hover:border-orange-200 transition"><a href="#">Recipes</a></li>
+          </ul>
+        </div>
+        <div class="navbar-end hidden lg:flex">
+          <a class="btn bg-teal-950 px-4 text-[16px] py-7 rounded-xl text-white">Browse recipes</a>
+        </div>
+      </div>
+    </header>
+  </div>
+  <section class="w-11/12 mx-auto py-10 lg:py-20 ">
+    <div class="hero">
+      <div class="hero-content text-center w-full">
+        <div class="w-full space-y-6">
+          <h1 class="title-font text-5xl lg:text-7xl text-teal-950"><span class="bg-orange-200">Healthy</span>
+            meals,
+            zero fuss</h1>
+          <p class="py-6 max-w-md mx-auto">
+            Discover eight quick, whole-food recipes that you can cook tonight - no processed junk, no guesswork.
+          </p>
+          <button class="btn bg-teal-950 px-4 text-[16px] py-7 rounded-xl text-white">Start exploring</button>
+          <div class="my-10 bg-white p-4 rounded-xl max-h-[500px] overflow-hidden object-cover">
+            <img
+              src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="" class="rounded-xl w-full block h-full">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--  -->
+  <section class="w-11/12 mx-auto py-8 lg:py-15 ">
+    <h2 class="title-font text-center text-3xl lg:text-5xl text-teal-950">What you'll get</h2>
+    <!-- Cards Container -->
+    <div class="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-full lg:w-10/12 lg:mx-auto my-15">
+      <!-- card 1 -->
+      <div class="space-y-8 shadow px-4 py-12 rounded-lg">
+        <div class="bg-white p-4 rounded-xl w-14">
+          <i class="fa-regular fa-snowflake"></i>
+        </div>
+        <h3 class="text-2xl lg:text-3xl font-bold">Whole-food recipes</h3>
+        <p>Each dish uses everyday, unprocessed ingredients.</p>
+      </div>
+      <!-- card 2 -->
+      <div class="space-y-8 shadow px-4 py-12 rounded-lg">
+        <div class="bg-white p-4 rounded-xl w-14">
+          <i class="fa-regular fa-snowflake"></i>
+        </div>
+        <h3 class="text-2xl lg:text-3xl font-bold">Minimum fuss</h3>
+        <p>Each dish uses everyday, unprocessed ingredients.</p>
+      </div>
+      <!-- card 3 -->
+      <div class="space-y-8 shadow px-4 py-12 rounded-lg">
+        <div class="bg-white p-4 rounded-xl w-14">
+          <i class="fa-regular fa-snowflake"></i>
+        </div>
+        <h3 class="text-2xl lg:text-3xl font-bold">Search in seconds</h3>
+        <p>Each dish uses everyday, unprocessed ingredients.</p>
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="w-full lg:w-10/12 mx-auto p-6 lg:px-16 py-8 lg:py-15 flex flex-col lg:flex-row justify-between items-center gap-14">
+    <div class="w-full lg:w-1/2 space-y-6">
+      <h2 class="title-font text-3xl lg:text-5xl text-teal-950">Built for real life</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat voluptatem vero, hic ab magnam cumque ipsam.
+        Facere architecto, iusto ducimus sit modi magnam excepturi nesciunt beatae eligendi hic, animi odio!</p>
+      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere rerum maxime perferendis, ab suscipit sed.</p>
+    </div>
+    <div class="w-full lg:w-1/2">
+      <img
+        src="https://images.unsplash.com/photo-1556908290-5e5facb961b4?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="" class="rounded-xl">
+    </div>
+  </section>
+
+  <section class="w-full lg:w-10/12 mx-auto p-6 lg:px-14 py-10 lg:py-20 ">
+    <div class="hero bg-orange-100 p-8 rounded-xl">
+      <div class="hero-content text-center w-full">
+        <div class="w-full space-y-6">
+          <h2 class="title-font text-3xl lg:text-5xl text-teal-950">Ready to cook smarter?</h2>
+          <p class="py-6 max-w-md mx-auto">
+            Discover eight quick, whole-food recipes that you can cook tonight - no processed junk, no guesswork.
+          </p>
+          <button class="btn bg-teal-950 px-4 text-[16px] py-7 rounded-xl text-white">Browse recipes</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>
